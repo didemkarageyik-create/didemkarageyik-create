@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0a17"/>
+      <stop offset="50%" stop-color="#160e26"/>
+      <stop offset="100%" stop-color="#0d0b18"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="897" height="217" rx="18" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="28" y="36" font-family="'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="700" fill="#fdf2f8">
+    GitHub Highlights &amp; Engineering Footprint
+  </text>
+  <text x="872" y="36" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12" font-weight="600" fill="#f472b6">
+    @didemkarageyik-create
+  </text>
+
+  <!-- 4 Stat Boxes -->
+  <g transform="translate(28, 54)">
+    <rect x="0" y="0" width="198" height="82" rx="12" fill="#1d1230" fill-opacity="0.75" stroke="#f472b6" stroke-opacity="0.28"/>
+    <text x="16" y="28" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#fbcfe8">REGIONAL CHAMPION</text>
+    <text x="16" y="55" font-family="'Segoe UI', -apple-system, sans-serif" font-size="22" font-weight="800" fill="#ffffff">1st Place</text>
+    <text x="16" y="72" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#d8b4fe">Turkcell CodeNight Hatay</text>
+  </g>
+
+  <g transform="translate(242, 54)">
+    <rect x="0" y="0" width="198" height="82" rx="12" fill="#1d1230" fill-opacity="0.75" stroke="#c084fc" stroke-opacity="0.28"/>
+    <text x="16" y="28" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e9d5ff">NATIONAL STAGE</text>
+    <text x="16" y="55" font-family="'Segoe UI', -apple-system, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Allstarr Final</text>
+    <text x="16" y="72" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#f9a8d4">AsistCell AI Platform</text>
+  </g>
+
+  <g transform="translate(456, 54)">
+    <rect x="0" y="0" width="198" height="82" rx="12" fill="#1d1230" fill-opacity="0.75" stroke="#f472b6" stroke-opacity="0.28"/>
+    <text x="16" y="28" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#fbcfe8">ARCHITECTURE</text>
+    <text x="16" y="55" font-family="'Segoe UI', -apple-system, sans-serif" font-size="22" font-weight="800" fill="#ffffff">Microservices</text>
+    <text x="16" y="72" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#d8b4fe">6+ Dockerized Services</text>
+  </g>
+
+  <g transform="translate(670, 54)">
+    <rect x="0" y="0" width="202" height="82" rx="12" fill="#1d1230" fill-opacity="0.75" stroke="#c084fc" stroke-opacity="0.28"/>
+    <text x="16" y="28" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e9d5ff">ACADEMIC FOCUS</text>
+    <text x="16" y="55" font-family="'Segoe UI', -apple-system, sans-serif" font-size="22" font-weight="800" fill="#ffffff">MIS @ HMKU</text>
+    <text x="16" y="72" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#f9a8d4">Software &amp; AI Systems</text>
+  </g>
+
+  <!-- Language Distribution Bar -->
+  <text x="28" y="162" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e9d5ff">
+    Primary Codebase Stack Distribution
+  </text>
+
+  <g transform="translate(28, 172)">
+    <rect x="0" y="0" width="370" height="10" rx="5" fill="#ec4899"/>
+    <rect x="372" y="0" width="200" height="10" rx="2" fill="#a855f7"/>
+    <rect x="574" y="0" width="145" height="10" rx="2" fill="#38bdf8"/>
+    <rect x="721" y="0" width="80" height="10" rx="2" fill="#fb7185"/>
+    <rect x="803" y="0" width="41" height="10" rx="5" fill="#facc15"/>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(28, 200)" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" fill="#e2d4f0">
+    <circle cx="6" cy="-4" r="4.5" fill="#ec4899"/>
+    <text x="16" y="0">TypeScript 44%</text>
+
+    <circle cx="146" cy="-4" r="4.5" fill="#a855f7"/>
+    <text x="156" y="0">Python / FastAPI 24%</text>
+
+    <circle cx="322" cy="-4" r="4.5" fill="#38bdf8"/>
+    <text x="332" y="0">React / Next.js 17%</text>
+
+    <circle cx="486" cy="-4" r="4.5" fill="#fb7185"/>
+    <text x="496" y="0">Java / Spring 9%</text>
+
+    <circle cx="634" cy="-4" r="4.5" fill="#facc15"/>
+    <text x="644" y="0">Docker &amp; SQL 6%</text>
+  </g>
+</svg>
