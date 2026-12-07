@@ -1,4 +1,4 @@
-name: Generate Diva Contribution Snake
+name: Generate Contribution Snake
 
 on:
   schedule:
@@ -16,19 +16,19 @@ jobs:
       contents: write
 
     steps:
-      - name: Generate Diva Pink/Violet Snake SVGs
+      - name: Generate Slate/Steel Snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-dark.svg?palette=github-dark&color_snake=%23f472b6&color_dots=%23161224,%234a1942,%23831843,%23db2777,%23f472b6
-            dist/snake-light.svg?palette=github-light&color_snake=%23db2777&color_dots=%23fdf2f8,%23fbcfe8,%23f472b6,%23db2777,%239d174d
+            dist/snake-dark.svg?palette=github-dark&color_snake=%2394a3b8&color_dots=%23161b22,%231e293b,%23334155,%23475569,%2360a5fa
+            dist/snake-light.svg?palette=github-light&color_snake=%23475569&color_dots=%23f1f5f9,%23cbd5e1,%2394a3b8,%2364748b,%23334155
 
       - name: Push snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
-          commit_message: "chore: update diva contribution snake [skip ci]"
+          commit_message: "chore: update contribution snake [skip ci]"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
