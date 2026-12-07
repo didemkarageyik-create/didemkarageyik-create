@@ -1,54 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 350" width="440" height="350">
   <defs>
     <linearGradient id="bg_skills" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d0a17"/>
-      <stop offset="100%" stop-color="#170f29"/>
+      <stop offset="0%" stop-color="#0b0e14"/>
+      <stop offset="100%" stop-color="#111620"/>
     </linearGradient>
     <linearGradient id="poly_skills" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.22"/>
-    </linearGradient>
-    <linearGradient id="border_skills" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.12"/>
     </linearGradient>
   </defs>
 
-  <rect x="1.5" y="1.5" width="437" height="337" rx="18" fill="url(#bg_skills)" stroke="url(#border_skills)" stroke-width="1.5"/>
+  <rect x="1" y="1" width="438" height="348" rx="12" fill="url(#bg_skills)" stroke="#21262d" stroke-width="1.2"/>
 
-  <text x="24" y="34" font-family="'Segoe UI', -apple-system, sans-serif" font-size="16" font-weight="700" fill="#fdf4ff">Engineering Competency Radar</text>
-  <text x="24" y="52" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" fill="#c4b5fd">Full-Stack Architecture &amp; Product Craft</text>
+  <text x="24" y="32" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.3" fill="#f1f5f9">MIS &amp; Systems Competency</text>
+  <text x="24" y="49" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" fill="#64748b">Information Systems, Analysis &amp; Architecture</text>
 
   <g>
-    <polygon points="220,162.5 242.1,175.2 242.1,200.8 220,213.5 197.9,200.8 197.9,175.2" fill="none" stroke="#f5d0fe" stroke-opacity="0.11" stroke-width="1"/>
-    <polygon points="220,137 264.2,162.5 264.2,213.5 220,239 175.8,213.5 175.8,162.5" fill="none" stroke="#f5d0fe" stroke-opacity="0.11" stroke-width="1"/>
-    <polygon points="220,111.5 286.3,149.8 286.3,226.2 220,264.5 153.7,226.2 153.7,149.8" fill="none" stroke="#f5d0fe" stroke-opacity="0.11" stroke-width="1"/>
-    <polygon points="220,86 308.3,137 308.3,239 220,290 131.7,239 131.7,137" fill="none" stroke="#f5d0fe" stroke-opacity="0.24" stroke-width="1"/>
-    <line x1="220" y1="188" x2="220" y2="86" stroke="#f5d0fe" stroke-opacity="0.14" stroke-width="1"/>
-    <line x1="220" y1="188" x2="308.3" y2="137" stroke="#f5d0fe" stroke-opacity="0.14" stroke-width="1"/>
-    <line x1="220" y1="188" x2="308.3" y2="239" stroke="#f5d0fe" stroke-opacity="0.14" stroke-width="1"/>
-    <line x1="220" y1="188" x2="220" y2="290" stroke="#f5d0fe" stroke-opacity="0.14" stroke-width="1"/>
-    <line x1="220" y1="188" x2="131.7" y2="239" stroke="#f5d0fe" stroke-opacity="0.14" stroke-width="1"/>
-    <line x1="220" y1="188" x2="131.7" y2="137" stroke="#f5d0fe" stroke-opacity="0.14" stroke-width="1"/>
+    <polygon points="220,175 239.9,186.5 239.9,209.5 220,221 200.1,209.5 200.1,186.5" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    <polygon points="220,152 259.8,175 259.8,221 220,244 180.2,221 180.2,175" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    <polygon points="220,129 279.8,163.5 279.8,232.5 220,267 160.2,232.5 160.2,163.5" fill="none" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    <polygon points="220,106 299.7,152 299.7,244 220,290 140.3,244 140.3,152" fill="none" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="220" y1="198" x2="220" y2="106" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="299.7" y2="152" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="299.7" y2="244" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="220" y2="290" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="140.3" y2="244" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="220" y1="198" x2="140.3" y2="152" stroke="#94a3b8" stroke-opacity="0.12" stroke-width="1"/>
 
-    <polygon points="220,92.1 301.3,141.1 297.7,232.9 220,274.7 136.1,236.4 145.8,145.2" fill="url(#poly_skills)" stroke="#f472b6" stroke-width="2.2"/>
-    <circle cx="220" cy="92.1" r="4.2" fill="#f472b6" stroke="#ffffff" stroke-width="1.5"/>
-    <text x="220" y="62" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#f3e8ff">Full-Stack Dev</text>
-    <text x="220" y="76" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#f472b6">94%</text>
-    <circle cx="301.3" cy="141.1" r="4.2" fill="#f472b6" stroke="#ffffff" stroke-width="1.5"/>
-    <text x="326.6" y="125" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#f3e8ff">UI / UX Craft</text>
-    <text x="326.6" y="139" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#f472b6">92%</text>
-    <circle cx="297.7" cy="232.9" r="4.2" fill="#f472b6" stroke="#ffffff" stroke-width="1.5"/>
-    <text x="326.6" y="251" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#f3e8ff">Microservices</text>
-    <text x="326.6" y="265" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#f472b6">88%</text>
-    <circle cx="220" cy="274.7" r="4.2" fill="#f472b6" stroke="#ffffff" stroke-width="1.5"/>
-    <text x="220" y="314" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#f3e8ff">AI &amp; ML Systems</text>
-    <text x="220" y="328" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#f472b6">85%</text>
-    <circle cx="136.1" cy="236.4" r="4.2" fill="#f472b6" stroke="#ffffff" stroke-width="1.5"/>
-    <text x="113.4" y="251" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#f3e8ff">MIS &amp; Strategy</text>
-    <text x="113.4" y="265" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#f472b6">95%</text>
-    <circle cx="145.8" cy="145.2" r="4.2" fill="#f472b6" stroke="#ffffff" stroke-width="1.5"/>
-    <text x="113.4" y="125" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#f3e8ff">DevOps &amp; Docker</text>
-    <text x="113.4" y="139" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#f472b6">84%</text>
+    <polygon points="220,110.6 293.3,155.7 290.1,238.5 220,280.8 145.1,241.2 147.5,156.1" fill="url(#poly_skills)" stroke="#60a5fa" stroke-width="1.8"/>
+    <circle cx="220" cy="110.6" r="3.6" fill="#60a5fa" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="220" y="84" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Systems Analysis</text>
+    <text x="220" y="97" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">95%</text>
+    <circle cx="293.3" cy="155.7" r="3.6" fill="#60a5fa" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="318.2" y="142" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Enterprise Apps</text>
+    <text x="318.2" y="155" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">92%</text>
+    <circle cx="290.1" cy="238.5" r="3.6" fill="#60a5fa" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="318.2" y="254" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Microservices</text>
+    <text x="318.2" y="267" text-anchor="start" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">88%</text>
+    <circle cx="220" cy="280.8" r="3.6" fill="#60a5fa" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="220" y="308" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Data &amp; Analytics</text>
+    <text x="220" y="321" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">90%</text>
+    <circle cx="145.1" cy="241.2" r="3.6" fill="#60a5fa" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="121.8" y="254" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Process Strategy</text>
+    <text x="121.8" y="267" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">94%</text>
+    <circle cx="147.5" cy="156.1" r="3.6" fill="#60a5fa" stroke="#0d1117" stroke-width="1.5"/>
+    <text x="121.8" y="142" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">UI Engineering</text>
+    <text x="121.8" y="155" text-anchor="end" font-family="'Segoe UI', -apple-system, sans-serif" font-size="10" font-weight="600" fill="#94a3b8">91%</text>
   </g>
 </svg>
